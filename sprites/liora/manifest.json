@@ -1,0 +1,42 @@
+{
+  "width": 1024,
+  "height": 1536,
+  "transparent": true,
+  "emotions": {
+    "neutral": {
+      "eyes-open_mouth-closed": "neutral_eyes-open_mouth-closed.webp",
+      "eyes-open_mouth-open": "neutral_eyes-open_mouth-open.webp",
+      "eyes-closed_mouth-closed": "neutral_eyes-closed_mouth-closed.webp",
+      "eyes-closed_mouth-open": "neutral_eyes-closed_mouth-open.webp"
+    },
+    "happy": {
+      "eyes-open_mouth-closed": "happy_eyes-open_mouth-closed.webp",
+      "eyes-open_mouth-open": "happy_eyes-open_mouth-open.webp",
+      "eyes-closed_mouth-closed": "happy_eyes-closed_mouth-closed.webp",
+      "eyes-closed_mouth-open": "happy_eyes-closed_mouth-open.webp"
+    },
+    "angry": {
+      "eyes-open_mouth-closed": "angry_eyes-open_mouth-closed.webp",
+      "eyes-open_mouth-half": "angry_eyes-open_mouth-half.webp",
+      "eyes-open_mouth-open": "angry_eyes-open_mouth-open.webp"
+    },
+    "sad": {
+      "eyes-open_mouth-closed": "sad_eyes-open_mouth-closed.webp",
+      "eyes-open_mouth-open": "sad_eyes-open_mouth-open.webp",
+      "eyes-closed_mouth-closed": "sad_eyes-closed_mouth-closed.webp",
+      "eyes-closed_mouth-open": "sad_eyes-closed_mouth-open.webp"
+    },
+    "relaxed": {
+      "eyes-open_mouth-closed": "relaxed_eyes-open_mouth-closed.webp",
+      "eyes-open_mouth-open": "relaxed_eyes-open_mouth-open.webp",
+      "eyes-closed_mouth-closed": "relaxed_eyes-closed_mouth-closed.webp",
+      "eyes-closed_mouth-open": "relaxed_eyes-closed_mouth-open.webp"
+    },
+    "surprised": {
+      "eyes-open_mouth-closed": "surprised_eyes-open_mouth-closed.webp",
+      "eyes-open_mouth-open": "surprised_eyes-open_mouth-open.webp",
+      "eyes-closed_mouth-closed": "surprised_eyes-closed_mouth-closed.webp",
+      "eyes-closed_mouth-open": "surprised_eyes-closed_mouth-open.webp"
+    }
+  }
+}

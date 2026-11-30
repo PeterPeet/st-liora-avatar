@@ -1,0 +1,11 @@
+{
+  "display_name": "Liora – Talking Avatar",
+  "loading_order": 100,
+  "requires": [],
+  "optional": ["expressions", "tts"],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Peter Hauer",
+  "version": "0.2.0",
+  "homePage": "https://github.com/PeterPeet/st-liora-avatar"
+}
